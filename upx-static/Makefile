@@ -5,9 +5,9 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=upx-static
-PKG_VERSION:=5.3.0
+PKG_VERSION:=5.3.1
 PKG_RELEASE:=1
-PKG_SOURCE_VERSION:=v5.3.0
+PKG_SOURCE_VERSION:=v5.3.1
 
 # Map OpenWrt $(ARCH) to UPX pre-built binary arch name.
 # NOTE: OpenWrt uses "aarch64", UPX tarball uses "arm64".
@@ -39,25 +39,25 @@ PKG_SOURCE_URL:=https://github.com/upx/upx/releases/download/$(PKG_SOURCE_VERSIO
 
 # AUTO-GENERATED HASHES BEGIN
 ifeq ($(UPX_ARCH),amd64)
-  PKG_HASH:=79cea8a50b6fa102d10c7b79a419cd77dead3cc2d78661de2dc5e5815dc505c1
+  PKG_HASH:=a559745c9de96101f77cab4a71c396556181b748fcade73e51cc5a6268dcecad
 else ifeq ($(UPX_ARCH),i386)
-  PKG_HASH:=d5ff15dfd7649d08970ffa86c9bae656b9fe3831285dd62db0ba7eabc6a3eae9
+  PKG_HASH:=857cecd35df49decddeb5a15be538f7428ba8a99bfd75ffb248eddb0114bda7e
 else ifeq ($(UPX_ARCH),arm64)
-  PKG_HASH:=2a4afa860ac7aa6968f88df7841823746e5d00ba56affdf9342c2f5254fb776f
+  PKG_HASH:=e227cff8f0458b9754c9fa8747d094237b34be0ad5466d6fc89d7cee542963a8
 else ifeq ($(UPX_ARCH),arm)
-  PKG_HASH:=541c8fc5e0ab43ae57273374215e6efe023aa43c2d5cf1e52a316a94a367bee5
+  PKG_HASH:=5c4331aecddb5aeea5151f7ba08d2465fa280d84caea9bd6d3eb5d7ae545b143
 else ifeq ($(UPX_ARCH),armeb)
-  PKG_HASH:=770e62b1a60b7fd281c34556e321566827f57a5eb77cd4976280b92df565b6f0
+  PKG_HASH:=300110e552a7815e26d7c25893848005fcae512985df127a700eb50cb6ebfc6c
 else ifeq ($(UPX_ARCH),mipsel)
-  PKG_HASH:=a4e6dc515aede12aeec7e8169a5f4c96da41cc58b5c834d8b6b7bddd015bb59d
+  PKG_HASH:=2e6832c3e1c8c5ef7ab6b3dcb50dc862a46b08c536310c38381ad3f808abe910
 else ifeq ($(UPX_ARCH),mips)
-  PKG_HASH:=84c3203cf70d17ced90b777bf843e412ebc7a586cb4ee1e4c9a4801227131bc6
+  PKG_HASH:=275e69d452d7cddafe9ac1a1b70b56be2126e1c0e94047788fde400acc78e2cb
 else ifeq ($(UPX_ARCH),powerpc)
-  PKG_HASH:=2996e46af638fc20aa019f6c950ac91a829af0dae33fbfeca62012a310b995bb
+  PKG_HASH:=56680a917041074ca92326ef6ef0d572f131c4551b1a4f2c1fb2eed78ffdbc80
 else ifeq ($(UPX_ARCH),powerpc64le)
-  PKG_HASH:=2102aa6c2e9fcdb147b27404bf87fc8f545327982ec9685efa5418be55be3480
+  PKG_HASH:=df5e2e23d6cac2f8da4d8a79863d833bdd813f0199887e1975f3219c6fdb72bc
 else ifeq ($(UPX_ARCH),riscv64)
-  PKG_HASH:=5a0663f369078cb069ac50252c9c8ca65a146307b7e6078c6f54f3bd146441ca
+  PKG_HASH:=b24e2d981150d205267405f563938afd9ee6ae130c5c9cb8cb7be883414552fc
 else
   $(error Unsupported UPX_ARCH '$(UPX_ARCH)' for upx-static)
 endif
