@@ -37,7 +37,7 @@ jobs:
           token: ${{ secrets.ACCESS_TOKEN || github.token }}
 
       - name: Delete workflow runs
-        uses: Mattraks/delete-workflow-runs@v2.1.0
+        uses: Mattraks/delete-workflow-runs@v2.1.1
         continue-on-error: true
         with:
           token: ${{ github.token }}
